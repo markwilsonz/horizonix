@@ -1,0 +1,9 @@
+.status-grid .panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.status-grid .button-row {
+  margin-top: 0.5rem;
+}
